@@ -1,0 +1,44 @@
+/.phpunit.cache
+/bootstrap/ssr
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/resources/js/actions
+/resources/js/routes
+/resources/js/wayfinder
+/vendor
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+
+# --- Agregados para Entorno de Desarrollo Local ---
+# Base de datos SQLite local (¡Muy importante para no subir tus registros locales!)
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Archivos temporales de Windows y Laragon
+Thumbs.db
+desktop.ini
+.laravel-pail/
+
+# Si estás usando carpetas de compilación de Flutter en este mismo directorio
+/build/
+.dart_tool/
